@@ -1,0 +1,1 @@
+"""Shipment receipt example package."""
